@@ -1,9 +1,7 @@
 # 👋 Hi, I'm Ester Granit  
 
-🚀 **Backend Developer | .NET & Clean Code Enthusiast**  
-
-I'm a highly motivated Backend Developer with 2+ years of experience in designing and implementing scalable, maintainable, and robust systems.  
-Currently focusing on **.NET development, Docker, software architecture, and design patterns**.  
+I'm a highly motivated Backend Developer with 3 years of experience in designing and implementing scalable, maintainable, and robust systems.  
+Currently focusing on **.NET development, software architecture, and AI-driven development**.  
 
 ---
 
@@ -12,14 +10,14 @@ Currently focusing on **.NET development, Docker, software architecture, and des
 - **Web Development:** ASP.NET, REST APIs, Node.js, React, HTML, CSS  
 - **Databases:** SQL Server, MongoDB, PostgreSQL  
 - **Operating Systems:** Windows, Linux  
-- **Tools & Technologies:** Git, Docker  
+- **Tools & Technologies:** Git, Docker, AI Coding Assistants (Claude Code) 
 
 ---
 
 ## 🎯 What I'm Working On
 - Applying **design patterns** and **clean architecture** principles.  
 - Leveraging **containerization with Docker** to improve development workflows.  
-- Building **resilient, observable, and scalable** backend systems with .NET.  
+- Building **resilient, observable, and scalable** backend systems with .NET Core.  
 
 ---
 
